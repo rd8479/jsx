@@ -6,7 +6,7 @@ function App(){
   return(
     <>
       <h1 className="Car">My car</h1>
-       <p>It has {x>218?kwtoph(x):kwtoph(218)} horsepower</p>
+       <p>It has {x>219?kwtoph(x):kwtoph(218)} horsepower</p>
     </>
   )
 }
